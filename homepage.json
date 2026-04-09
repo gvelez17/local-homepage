@@ -1,0 +1,17 @@
+{
+  "Getting Started": [
+    {"title": "GitHub", "url": "https://github.com"},
+    {"title": "Gmail", "url": "https://mail.google.com"},
+    {"title": "Calendar", "url": "https://calendar.google.com"}
+  ],
+  "Work": [
+    {"title": "Notion", "url": "https://notion.so"},
+    {"title": "Linear", "url": "https://linear.app"},
+    {"title": "Slack", "url": "https://slack.com"}
+  ],
+  "Dev": [
+    {"title": "localhost", "url": "http://localhost:3000"},
+    {"title": "Stack Overflow", "url": "https://stackoverflow.com"},
+    {"title": "MDN", "url": "https://developer.mozilla.org"}
+  ]
+}
